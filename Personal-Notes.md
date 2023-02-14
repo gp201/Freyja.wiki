@@ -11,12 +11,12 @@
 			"type": "python",
 			"request": "launch",
 			"program": "${workspaceFolder}/freyja/_cli.py",
-            "args": ["plot",
-                    "freyja/data/aggregated_result.tsv",
+			"args": ["plot",
+					"freyja/data/aggregated_result.tsv",
 					"--lineages",
-                    "--output", "plot_4.pdf",
-                    "--times", "freyja/data/times_metadata.csv",
-                    "--interval", "W-SAT",
+					"--output", "plot_4.pdf",
+					"--times", "freyja/data/times_metadata.csv",
+					"--interval", "W-SAT",
 					"--config", "freyja/data/plot_config.yml"
 				],
 			"console": "integratedTerminal",
@@ -24,4 +24,5 @@
 		}
 	]
 }
+
 ```

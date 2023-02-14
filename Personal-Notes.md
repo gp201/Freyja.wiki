@@ -1,4 +1,4 @@
-Debug
+## Debug Plot Module
 ```json
 {
 	// Use IntelliSense to learn about possible attributes.
@@ -13,9 +13,12 @@ Debug
 			"program": "${workspaceFolder}/freyja/_cli.py",
             "args": ["plot",
                     "freyja/data/aggregated_result.tsv",
-                    "--output", "plot.png",
+					"--lineages",
+                    "--output", "plot_4.pdf",
                     "--times", "freyja/data/times_metadata.csv",
-                    "--interval", "D"],
+                    "--interval", "W-SAT",
+					"--config", "freyja/data/plot_config.yml"
+				],
 			"console": "integratedTerminal",
 			"justMyCode": true
 		}
